@@ -86,10 +86,10 @@ const TIME_STOP_SLOTS = 9000; // about an hour sideways is enough
 const TIME_STOP_MAX_RATIO = 1.05;
 
 // --- guardrail probes ----------------------------------------------------
-const PROBE_COOLDOWN_SLOTS = 450;
-const PROBE_SIZE = 18_000_000n; // 0.018 SOL, above the 0.01 round-trip bar
-const PROBE_TAKE = 1.05;
-const PROBE_STOP = 0.95;
+const PROBE_COOLDOWN_SLOTS = 350;
+const PROBE_SIZE = 14_000_000n; // 0.014 SOL, above the 0.01 round-trip bar
+const PROBE_TAKE = 1.04;
+const PROBE_STOP = 0.965;
 const PROBE_MAX_HOLD_SLOTS = 750;
 const DISTINCT_TARGET = 25; // aim past the 20-coin bar
 const DISTINCT_BAR = 20;
@@ -449,7 +449,7 @@ await runBot({
     // Stay ahead of the pace the window demands: a probe that fails
     // or a coin that completes must not sink the guardrail.
     const paceNeeded = (DISTINCT_TARGET * Math.min(elapsed, WINDOW_SLOTS)) / WINDOW_SLOTS;
-    const behindPace = distinctProgress(state) < paceNeeded + 5;
+    const behindPace = distinctProgress(state) < paceNeeded + 6;
 
     // Main entry: best-scoring pullback only, one at a time.
     if (

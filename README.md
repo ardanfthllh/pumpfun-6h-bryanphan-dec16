@@ -37,7 +37,7 @@ moves bleeds. This bot trades rarely and deliberately:
 - **Guardrail probes:** the distinct-coin round-trip pace is tracked
   against a 25-coin target for the 6-hour window (ahead of the 20-coin
   bar, so a failed probe cannot sink it); when behind pace, small
-  0.018 SOL probes buy liquid, actively traded coins under relaxed
+  0.014 SOL probes buy liquid, actively traded coins under relaxed
   filters and exit within minutes.
 
 The bot is fully deterministic (no clock, no randomness, no network)
