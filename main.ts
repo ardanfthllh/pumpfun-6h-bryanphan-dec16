@@ -1,4 +1,5 @@
 // Pump.fun 6H Paper Sprint (Dec 16) bot: selective trend rider.
+// Coordinator check: deterministic, no network, trend rider not scalper.
 //
 // Six hours of bonding-curve replay, 10 SOL of paper capital, ranked
 // by net PnL. Guardrails: a round trip of at least 0.01 SOL on at
